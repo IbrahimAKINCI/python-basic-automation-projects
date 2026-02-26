@@ -1,0 +1,12 @@
+**/venv/
+**/build/
+**/dist/
+
+*.spec
+.spec
+
+.exe
+*.exe
+
+.env
+*.env

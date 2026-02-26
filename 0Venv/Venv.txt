@@ -1,0 +1,45 @@
+1-python Dosyaadi.py (dosya çalıştırma)
+
+1- (Venv oluşturmak)
+2- Terminal i aç (cmd yazarak normal terminale geçebilirsin)
+3- cd path (örn:C:\CodesOnVS\LearnBusiness\4ExcelMailAuto)
+4- python -m venv venv (venv oluştur)
+5- venv\Scripts\activate (venv aktif et) (deactivate yazarak çıkabilirsin)
+6- (venv) C:\Users\... (Başarılı ise böyle görünür)
+7- pip install ile Venv içindeyken gerekenleri kur (örn: pip install pandas openpyxl)
+
+
+
+1- (Exe yapmak)
+2- Venv aktif et 
+3- pip install pyinstaller (all = pip install pandas openpyxl pyinstaller)
+4- pyinstaller --onefile --noconsole main.py
+
+5- pyinstaller --onefile --noconsole --icon=mail.ico main.py (iconlu yapmak)
+6- pyinstaller --onefile --noconsole --name MailSender12 main.py (Ad yazma (MailSender12))
+7- pyinstaller --onefile --name ExcelAuto --icon=sonic.ico excelAuto.py (hem isimli hem ikonlu)
+
+
+1- (Githuba yükleme) 
+2-(.gitignore oluşturmayı unutma) (venv in içindekiler için requirements txt oluştur)
+3-git init
+  git add .
+  git commit -m "ilk commit"
+  git branch -M main
+  git remote add origin REPO_LINK
+  git push -u origin main
+
+
+1- (.env oluşturma (şifre gizleme))
+2- pip install python-dotenv (venv aktifken)
+3- .env oluştur içine örn:EMAIL=seninmail@gmail.com
+                            PASSWORD=bababafgdfvdfger ("" kullanma)
+4- python dosyasına yaz from dotenv import load_dotenv
+                                    import os
+5- değişkenleri değiştir örn:load_dotenv()
+
+                            EMAIL = os.getenv("EMAIL")
+                            PASSWORD = os.getenv("PASSWORD")
+
+
+ReadMe.md dosyasında # ile başlarsan dücleyi mavi yapar.
